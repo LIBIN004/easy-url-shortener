@@ -1,0 +1,16 @@
+8:27:22 AM [vite] warning: `esbuild` option was specified by "vite:react-babel" plugin. This option is deprecated, please use `oxc` instead.
+8:27:22 AM [vite] warning: `optimizeDeps.esbuildOptions` option was specified by "vite:react-babel" plugin. This option is deprecated, please use `optimizeDeps.rolldownOptions` instead.
+Both esbuild and oxc options were set. oxc options will be used and esbuild options will be ignored. The following esbuild options were set: `{ jsx: 'automatic', jsxImportSource: undefined }`
+
+ RUN  v4.1.11 /home/claude/url-shortener/frontend
+
+ ✓ src/components/Hero.test.tsx (5 tests) 295ms
+ ✓ src/components/UrlTable.test.tsx (3 tests) 287ms
+ ✓ src/App.test.tsx (3 tests) 262ms
+ ✓ src/components/Pagination.test.tsx (5 tests) 59ms
+
+ Test Files  4 passed (4)
+      Tests  16 passed (16)
+   Start at  08:27:23
+   Duration  5.45s (transform 226ms, setup 451ms, import 570ms, tests 904ms, environment 2.96s)
+

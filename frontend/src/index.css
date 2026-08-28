@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+  background: #faf7f7;
+  color: #333333;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: #2d5f9e;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
