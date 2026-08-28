@@ -127,6 +127,10 @@ Recent URLs table:
 
 ![App main view](screenshots/app-main.png)
 
+Full page view - table, pagination, and the statistics chart together:
+
+![Full page view with stats chart](screenshots/app-full-page.png)
+
 Shortened a real URL, shows up in the table right away:
 
 ![Shortened result](screenshots/app-shortened-result.png)
