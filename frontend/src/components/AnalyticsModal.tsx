@@ -1,11 +1,19 @@
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import type { Analytics } from '../api/types';
 
+function formatUtcTimestamp(value: string): string {
+  const hasTimezone = /Z|[+-]\d{2}:\d{2}$/.test(value);
+  const iso = hasTimezone ? value : `${value}Z`;
+  return new Date(iso).toLocaleString('en-IN');
+}
+
 interface AnalyticsModalProps {
   analytics: Analytics | null;
   loading: boolean;
   onClose: () => void;
 }
+
+
 
 export default function AnalyticsModal({ analytics, loading, onClose }: AnalyticsModalProps) {
   return (
@@ -36,11 +44,11 @@ export default function AnalyticsModal({ analytics, loading, onClose }: Analytic
               <dt>Total clicks</dt>
               <dd>{analytics.click_count}</dd>
               <dt>Created on</dt>
-              <dd>{new Date(analytics.created_at).toLocaleString()}</dd>
+              <dd>{formatUtcTimestamp(analytics.created_at)}</dd>
               <dt>Last accessed</dt>
               <dd>
                 {analytics.last_accessed_at
-                  ? new Date(analytics.last_accessed_at).toLocaleString()
+                  ? formatUtcTimestamp(analytics.last_accessed_at)
                   : 'Never'}
               </dd>
             </dl>

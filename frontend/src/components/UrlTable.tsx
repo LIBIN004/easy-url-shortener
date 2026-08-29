@@ -6,7 +6,8 @@ interface UrlTableProps {
 }
 
 function formatDate(iso: string): string {
-  const d = new Date(iso);
+  const hasTimezone = /Z|[+-]\d{2}:\d{2}$/.test(iso);
+  const d = new Date(hasTimezone ? iso : `${iso}Z`);
   const weekday = d.toLocaleDateString('en-US', { weekday: 'long' });
   const day = d.getDate();
   const month = d.toLocaleDateString('en-US', { month: 'long' });
